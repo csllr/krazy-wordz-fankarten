@@ -37,7 +37,7 @@ Alle Texte stehen in [karten.txt](karten.txt).
 - 21 Blatt Papier A4, 100–120 g/m² (normales 80-g-Papier geht auch, die Karte dahinter macht es stabil)
 - Schneidemaschine (am schnellsten) oder Lineal, Cutter und Schneidematte, notfalls eine Schere
 - etwas, das die Karten stabil macht, zum Beispiel **189 Kartenhüllen 66 × 92 mm** und **189 alte Sammelkarten
-  63 × 88 mm** als Einlage (mehr dazu und andere Möglichkeiten in [Schritt 3](#3-stabil-machen))
+  63 × 88 mm** als Einlage, eine pro Karte: 180 Aufgaben und 9 leere (mehr dazu und andere Möglichkeiten in [Schritt 3](#3-stabil-machen))
 
 Weniger geht natürlich auch: Jede Seite ergibt 9 fertige Karten, du kannst auch nur einen Teil drucken.
 
