@@ -62,7 +62,7 @@ def platzhalter_rueckseite():
     rahmen = Image.new("RGBA", (w, h), (0, 0, 0, 0)); rahmen.paste(im, (0, 0), maske)
     d = ImageDraw.Draw(rahmen)
     d.rounded_rectangle((22, 22, w - 23, h - 23), 18, outline=(32, 74, 150, 255), width=10)
-    for i, (t, g) in enumerate((("Rückseite", 46), ("alte Pokémon-Karte", 34), ("(Platzhalter)", 26))):
+    for i, (t, g) in enumerate((("Rückseite", 46), ("z. B. alte Pokémon-Karte", 32), ("(Platzhalter)", 26))):
         f = schrift(g, i < 2)
         tw = d.textlength(t, font=f)
         d.text(((w - tw) / 2, h / 2 - 70 + i * 58), t, font=f, fill=(255, 255, 255, 235))
@@ -106,7 +106,7 @@ for x, inhalt in ((spalten[2], vorne), (spalten[3], hinten)):
     schatten(bild, (x, oben - 30), hu.width, hu.height, 10)
     bild.alpha_composite(hu, (x, oben - 30))
 beschriftung(d, spalten[0], 40, "1", "Ausdruck", ["ausgeschnitten, 88 × 63 mm", "hochkant drehen"], 500)
-beschriftung(d, spalten[1], 40, "2", "Alte Pokémon-Karte", ["kommt dahinter, Rückseite", "nach außen"], 500)
+beschriftung(d, spalten[1], 40, "2", "Alte Sammelkarte", ["z. B. Pokémon, kommt dahinter,", "Rückseite nach außen"], 500)
 beschriftung(d, spalten[2], 40, "3", "In der Hülle: vorne", ["Ausdruck zeigt nach vorn"], 500)
 beschriftung(d, spalten[3], 40, "4", "… und hinten", ["alle Karten gleich"], 500)
 f = schrift(26, False)

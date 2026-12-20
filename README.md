@@ -2,8 +2,9 @@
 
 Neue Aufgabenkarten für das Partyspiel **Krazy Wordz** von Ravensburger, geeignet ab etwa 12 Jahren. Die Karten
 sind gestaltet wie im Original: Querformat, die Aufgabe steht zweimal darauf, die untere Hälfte auf dem Kopf, damit
-man sie von beiden Seiten des Tischs lesen kann. Gedruckt wird auf normales Papier. In einer Kartenhülle mit einer
-alten Pokémon-Karte dahinter wird daraus eine stabile Karte, und alle Karten haben die gleiche Rückseite.
+man sie von beiden Seiten des Tischs lesen kann. Gedruckt wird auf normales Papier. Steckt man den Ausdruck in eine
+Kartenhülle und schiebt eine alte Sammelkarte dahinter (zum Beispiel eine Pokémon-Karte), wird daraus eine stabile
+Karte, und alle Karten haben die gleiche Rückseite. Andere Wege gehen auch, siehe [unten](#3-stabil-machen).
 
 > Inoffizielles Fanprojekt, nicht von Ravensburger. Du brauchst das Originalspiel (Buchstaben, Tableaus,
 > Tippkarten). Die Texte sind neu geschrieben, es sind keine Originalkarten enthalten.
@@ -36,9 +37,8 @@ Alle Texte stehen in [karten.txt](karten.txt).
 - einen Drucker (Farbe ist schöner, Schwarzweiß geht auch)
 - 21 Blatt Papier A4, 100–120 g/m² (normales 80-g-Papier geht auch, die Karte dahinter macht es stabil)
 - Schneidemaschine (am schnellsten) oder Lineal, Cutter und Schneidematte, notfalls eine Schere
-- **189 Kartenhüllen 66 × 92 mm** („Standard“-Größe für Sammelkarten), mit durchsichtiger Rückseite
-- **189 alte Sammelkarten 63 × 88 mm** als Rückseite, z. B. aussortierte Pokémon-Karten. Wichtig ist nur, dass alle
-  die gleiche Rückseite haben.
+- etwas, das die Karten stabil macht, zum Beispiel **189 Kartenhüllen 66 × 92 mm** und **189 alte Sammelkarten
+  63 × 88 mm** als Einlage (mehr dazu und andere Möglichkeiten in [Schritt 3](#3-stabil-machen))
 
 Weniger geht natürlich auch: Jede Seite ergibt 9 fertige Karten, du kannst auch nur einen Teil drucken.
 
@@ -46,7 +46,7 @@ Weniger geht natürlich auch: Jede Seite ergibt 9 fertige Karten, du kannst auch
 
 1. PDF öffnen und **Querformat** einstellen.
 2. Größe **100 %** bzw. **„Tatsächliche Größe“** wählen, **nicht** „An Seite anpassen“.
-3. Nur **einseitig** drucken, die Rückseite kommt von der Pokémon-Karte.
+3. Nur **einseitig** drucken.
 4. Erst eine Probeseite drucken und nachmessen: Die Linie **„50 mm“** unten rechts muss genau 5 cm lang sein, eine
    Karte genau 88 × 63 mm. Stimmt das, alle Seiten drucken.
 
@@ -60,22 +60,38 @@ einen weißen Rand von 2,5 mm, ein Millimeter daneben fällt also nicht auf.
 
 Tipp: Mit der Schneidemaschine kann man mehrere Bögen auf einmal schneiden, wenn sie genau übereinanderliegen.
 
-## 3. In die Hüllen stecken
+## 3. Stabil machen
 
-![Aufbau: Ausdruck vorne, alte Pokémon-Karte dahinter, beides in der Hülle](docs/aufbau.png)
+Ein Ausdruck auf Papier allein ist zu dünn und scheint durch. Es gibt mehrere Wege, daraus eine richtige Karte zu
+machen. Wichtig ist nur, dass am Ende alle Karten von hinten gleich aussehen.
+
+### Hülle mit alter Sammelkarte (unser Weg)
+
+Der Tipp kam aus einem Spieleladen: Kartenhüllen im Standardformat **66 × 92 mm**, vorne der Ausdruck, dahinter eine
+alte Sammelkarte im Format **63 × 88 mm**, zum Beispiel aussortierte Pokémon-Karten, die es oft günstig als
+Sammelware gibt. Die Karte macht den Ausdruck steif, und ihre Rückseite ist die einheitliche Rückseite des Stapels.
+
+![Aufbau: Ausdruck vorne, alte Sammelkarte dahinter, beides in der Hülle](docs/aufbau.png)
 
 1. Den Ausdruck **hochkant** drehen. Die Hülle ist hochkant, die Karte liegt im Spiel quer.
 2. Ausdruck mit der Schrift nach vorn in die Hülle schieben.
-3. Die Pokémon-Karte dahinter schieben, **mit ihrer Rückseite nach außen**, also Vorderseite an Vorderseite.
+3. Die alte Karte dahinter schieben, **mit ihrer Rückseite nach außen**, also Vorderseite an Vorderseite.
 4. Fertig: Vorne liest man die Aufgabe, hinten sehen alle Karten gleich aus.
 
-Der Ausdruck ist genau so groß wie die Pokémon-Karte und rutscht in der Hülle nicht herum.
+Der Ausdruck ist genau so groß wie eine Sammelkarte im Standardformat und rutscht in der Hülle nicht herum.
+
+### Andere Möglichkeiten
+
+- **Hüllen mit farbiger, blickdichter Rückseite:** Dann ist die Rückseite schon einheitlich. Als Einlage reicht
+  irgendeine Karte oder ein Stück Pappe in 63 × 88 mm, damit der Ausdruck steif wird.
+- **Ohne Hüllen:** auf dünnen Karton drucken (200–250 g/m², wenn der Drucker das kann) oder den Ausdruck auf Pappe
+  kleben. Die Rückseite ist dann einfach weiß.
 
 ## 4. Spielen
 
 Gespielt wird nach den normalen Regeln von Krazy Wordz, statt der Originalkarten (oder zusätzlich) nimmst du die neuen.
 Die Originalkarten haben eine andere Rückseite. Wer beide Stapel mischen will, steckt sie am besten ebenfalls in
-Hüllen mit Pokémon-Karten, sofern sie hineinpassen. Sonst spielt man einfach mit einem Stapel.
+Hüllen mit der gleichen Einlage, sofern sie hineinpassen. Sonst spielt man einfach mit einem Stapel.
 
 Die 9 leeren Karten sind für eigene Ideen: die Aufgabe in beide Hälften schreiben, die untere auf dem Kopf.
 
