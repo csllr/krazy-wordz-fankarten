@@ -62,13 +62,8 @@ Tipp: Mit der Schneidemaschine kann man mehrere Bögen auf einmal schneiden, wen
 ## 3. Stabil machen
 
 Ein Ausdruck auf Papier allein ist zu dünn und scheint durch. Es gibt mehrere Wege, daraus eine richtige Karte zu
-machen. Wichtig ist nur, dass am Ende alle Karten von hinten gleich aussehen.
-
-### Hülle mit alter Sammelkarte (unser Weg)
-
-Der Tipp kam aus einem Spieleladen: Kartenhüllen im Standardformat **66 × 92 mm**, vorne der Ausdruck, dahinter eine
-alte Sammelkarte im Format **63 × 88 mm**, zum Beispiel aussortierte Pokémon-Karten, die es oft günstig als
-Sammelware gibt. Die Karte macht den Ausdruck steif, und ihre Rückseite ist die einheitliche Rückseite des Stapels.
+machen. Wichtig ist nur, dass am Ende alle Karten von hinten gleich aussehen. Einfach Kartenhüllen im Standardformat **66 × 92 mm** nehmen, vorne der Ausdruck, dahinter eine
+alte Sammelkarte im Format **63 × 88 mm**, zum Beispiel aussortierte Pokémon-Karten. Die Karte macht den Ausdruck steif, und ihre Rückseite ist die einheitliche Rückseite des Stapels.
 
 ![Aufbau: Ausdruck vorne, alte Sammelkarte dahinter, beides in der Hülle](docs/aufbau.png)
 
