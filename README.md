@@ -14,8 +14,7 @@ Karte, und alle Karten haben die gleiche Rückseite. Andere Wege gehen auch, sie
 ## Was drin ist
 
 **[krazy-wordz-erweiterung.pdf](krazy-wordz-erweiterung.pdf)** (21 Seiten A4 quer, 9 Karten pro Seite):
-180 Aufgaben in 10 Kategorien und 9 leere Karten für eigene Ideen. Jede Kategorie hat eine eigene Farbe, so kann man
-die Karten in der Tischmitte auch aus der Entfernung auseinanderhalten („die Orangene war's!“).
+180 Aufgaben in 10 Kategorien und 9 leere Karten für eigene Ideen. Jede Kategorie hat eine eigene Farbe.
 
 | Kategorie | Beispiele |
 |---|---|
