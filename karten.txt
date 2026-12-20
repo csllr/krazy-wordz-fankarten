@@ -1,0 +1,204 @@
+# Aufgabenkarten für die Krazy-Wordz-Erweiterung
+# "## Kategorie" beginnt eine Kategorie, jede weitere Zeile ist eine Karte.
+# Leere Zeilen und Zeilen mit "#" am Anfang werden übersprungen.
+# Neue Kategorie: Farbe und Symbol in karten.py unter KATEGORIEN eintragen.
+
+## Namen
+Name eines finnischen Eishockey-Torwarts
+Künstlername eines Schlagersängers
+Name des Bösewichts im nächsten Superheldenfilm
+Name einer Hexe, die nur Gutes tut
+Spitzname für die strengste Lehrerin der Schule
+Name eines Roboters, der Pfannkuchen backt
+Name eines Piratenkapitäns ohne Schiff
+Name eines Detektivs, der jeden Fall verliert
+Name eines Sumo-Ringers
+Name einer Opernsängerin aus Wien
+Name eines Wrestlers mit Glitzermaske
+Name einer Band, die nur Weihnachtslieder spielt
+Name des Hofhunds auf einem Bauernhof
+Name des Geists, der in der Schule spukt
+Gamertag eines Profi-Zockers
+Name eines Kreuzfahrtschiffs
+Beliebter Babyname im Jahr 2080
+Name eines griechischen Philosophen
+
+## Sprachen
+„Hallo“ auf Elbisch
+„Gesundheit!“ auf Schwedisch
+„Lauf!“ in der Sprache der Dinosaurier
+Fluch eines Zwergs, der sich auf den Daumen haut
+Schlachtruf der Wikinger
+„Lecker!“ auf Italienisch
+„Feierabend!“ auf Finnisch
+„Achtung, Lehrer kommt!“ in Geheimsprache
+„Tschüss“ auf Walisisch
+„Ich liebe dich“ auf Französisch
+„Mir ist langweilig“ auf Ungarisch
+Das erste Wort, das ein Papagei lernt
+Was ein Baby sagt, wenn es Brokkoli sieht
+Ausruf, wenn man barfuß auf einen Legostein tritt
+Begrüßung unter Höhlenmenschen
+„Gewonnen!“ auf Niederländisch
+„Halt die Klappe!“ auf Spanisch
+Das Erste, was Außerirdische zu uns sagen
+
+## Geräusche
+Geräusch eines Kühlschranks um drei Uhr nachts
+Geräusch, wenn man in Wackelpudding springt
+Was ein Faultier beim Aufwachen sagt
+Klingelton eines uralten Handys
+Staubsauger, der gerade eine Socke verschluckt
+Was der Toaster ruft, wenn das Brot fertig ist
+Schluckauf eines Riesen
+Niesen einer Maus
+Schnee, der vom Dach rutscht
+Gähnen eines Nilpferds
+Magenknurren mitten in der Mathearbeit
+Geräusch einer rostigen Schaukel
+Lachen eines Delfins
+Gummistiefel, die im Matsch stecken bleiben
+Schnarchen eines Drachen
+WLAN-Router beim Neustart
+Katze, die eine Tasse vom Tisch schubst
+Luftballon, der durchs Zimmer saust
+
+## Erfindungen
+Deo für Fußballtorwarte
+Shampoo für Hunde mit Locken
+App, die Hausaufgaben erledigt
+Spielkonsole aus dem Jahr 2100
+Energydrink für Omas
+Müsli mit Gemüse
+Elektroauto aus Schweden
+Parfüm, das nach Pommes riecht
+Medikament gegen Langeweile
+Zahnpasta für Vampire
+Brettspiel, das keiner versteht
+Waschmittel für Superheldenumhänge
+Gerät, das Socken paarweise zusammenhält
+Smartphone für Hunde
+Sonnencreme für Schneemänner
+Roboter, der das Zimmer aufräumt
+Gummibärchen mit Pfefferminzgeschmack
+Wecker, den man nicht ausschalten kann
+
+## Tiere & Pflanzen
+Tier, das nur nachts tanzt
+Neu entdeckte Dinosaurierart
+Leuchtender Fisch aus der Tiefsee
+Mischung aus Hamster und Igel
+Haustier eines Zauberers
+Vogel, der rückwärts fliegt
+Monster unter dem Bett
+Käfer, der nach Erdbeeren riecht
+Riesenspinne aus dem Regenwald
+Seeungeheuer aus einem schottischen See
+Das gefährlichste Tier Australiens
+Kleinster Drache der Welt
+Pinguinart aus der Antarktis
+Das faulste Haustier der Welt
+Giftpilz, den man nie essen sollte
+Fleischfressende Pflanze
+Blume, die nur alle hundert Jahre blüht
+Kaktus, der Wasser spuckt
+
+## Essen & Trinken
+Griechische Vorspeise
+Süßigkeit aus Japan
+Bayerische Spezialität
+Nachtisch, der wackelt
+Mensa-Essen, das keiner isst
+Pizza mit Ananas und Fisch
+Neuer Burger in der Burgerbude
+Zaubertrank, der unsichtbar macht
+Snack für einen Filmabend
+Brotsorte aus dem Biomarkt
+Französischer Stinkekäse
+Kaugummisorte, die es nicht geben sollte
+Russischer Wintereintopf
+Eissorte für Hunde
+Extrem scharfe Chilisorte
+Getränk auf einer Raumstation
+Frühstück eines Ritters
+Nudelsorte aus Italien
+
+## Orte
+Kleines Dorf in den Alpen
+Insel in der Südsee
+Vulkan auf Island
+Hauptstadt eines Fantasielandes
+Planet in einer fernen Galaxie
+Haltestelle, an der nie ein Bus hält
+Freizeitpark nur für Großeltern
+Berg im Himalaya
+Fluss im Dschungel
+Burg eines verarmten Ritters
+Bahnhof in der Schweiz
+Campingplatz in Schweden
+Kurort an der Ostsee
+Stadt unter Wasser
+Höhle, in der ein Troll wohnt
+Mond des Jupiter
+Geheimer Club im Keller
+Oase in der Sahara
+
+## Alltag & Schule
+Ausrede für vergessene Hausaufgaben
+Schimpfwort, das niemanden beleidigt
+Neues Schulfach
+Krankheit, die nur montags auftritt
+Tanzschritt bei der Abschlussparty
+Jugendwort des Jahres 2040
+Was Eltern rufen, wenn das Essen fertig ist
+Name des Klassen-Gruppenchats
+Grund, warum man zu spät kommt
+Gefühl, wenn das WLAN weg ist
+Wort, mit dem Eltern cool sein wollen
+Spiel für die große Pause
+Was Opa zu seinem Smartphone sagt
+Krankheit vom zu langen Zocken
+Neue Übung im Sportunterricht
+Gefühl am letzten Ferientag
+Wort für jemanden, der immer zu spät kommt
+Laune am Montagmorgen
+
+## Fantasy & Weltall
+Zauberspruch gegen Pickel
+Fluch, der einen in ein Huhn verwandelt
+Raumschiff von Außerirdischen
+Schwert eines Helden
+Heiltrank aus Krötenschleim
+Lachen eines Bösewichts
+Geheimwaffe einer Superheldin
+Magischer Edelstein
+Zeitmaschine aus Omas Keller
+Superkraft, die niemand braucht
+Zaubererschule in den Bergen
+Elfenstadt im Wald
+Fest der Trolle bei Vollmond
+Codewort einer Geheimagentin
+Planet, auf dem es nur Kekse gibt
+Krankheit, an der nur Zombies leiden
+Kampfschrei eines Ninjas
+Außerirdischer, der sich als Lehrer verkleidet
+
+## Sport & Spiel
+Neue olympische Disziplin
+Trick beim Skateboarden
+Yoga-Übung für Katzen
+Kampfsport aus Korea
+Fußballverein aus Brasilien
+Tanz aus Südamerika
+Name eines Rennpferds
+Geheimer Karate-Griff
+Kartenspiel, das Opa erfunden hat
+Torjubel eines Fußballprofis
+Name einer Rennyacht
+Sportart auf dem Mond
+Wintersport mit Badewanne
+Schachzug, der immer gewinnt
+Trickwurf beim Basketball
+Neuer Trendsport aus Kalifornien
+Ballspiel der alten Römer
+Zaubertrick, den jeder durchschaut
