@@ -41,17 +41,26 @@ RADIUS = 3.5 * mm
 STREIFEN = 5 * mm        # Farbstreifen an der Außenkante jeder Hälfte
 TEXT = HexColor("#1D1D2B")
 
+# Schriften liegen im Ordner schriften/ (SIL Open Font License), damit es auf jedem System gleich aussieht.
+SCHRIFTEN_ORDNER = HIER / "schriften"
 SCHRIFTEN = {
-    "Text": "/usr/share/fonts/rsms-inter-fonts/InterDisplay-ExtraBold.ttf",
-    "Kopf": "/usr/share/fonts/rsms-inter-fonts/InterDisplay-Black.ttf",
-    "Klein": "/usr/share/fonts/rsms-inter-fonts/Inter-SemiBold.ttf",
-    "Symbol": "/usr/share/fonts/google-noto-emoji-fonts/NotoEmoji-Regular.ttf",
+    "Text": "InterDisplay-ExtraBold.ttf",
+    "Kopf": "InterDisplay-Black.ttf",
+    "Klein": "Inter-SemiBold.ttf",
+    "Symbol": "NotoEmoji-Regular.ttf",
 }
 
 
+def schrift_pfad(datei):
+    pfad = SCHRIFTEN_ORDNER / datei
+    if not pfad.exists():
+        raise SystemExit(f"Schrift fehlt: {pfad}")
+    return str(pfad)
+
+
 def schriften_laden():
-    for name, pfad in SCHRIFTEN.items():
-        pdfmetrics.registerFont(TTFont(name, pfad))
+    for name, datei in SCHRIFTEN.items():
+        pdfmetrics.registerFont(TTFont(name, schrift_pfad(datei)))
 
 
 def karten_lesen(pfad):

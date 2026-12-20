@@ -27,7 +27,7 @@ def karte(nr):
 
 def schrift(gr, fett=True):
     f = "InterDisplay-Bold.ttf" if fett else "Inter-Regular.ttf"
-    return ImageFont.truetype(f"/usr/share/fonts/rsms-inter-fonts/{f}", gr)
+    return ImageFont.truetype(str(Path(__file__).parent / "schriften" / f), gr)
 
 def runde_maske(size, r):
     m = Image.new("L", size, 0)

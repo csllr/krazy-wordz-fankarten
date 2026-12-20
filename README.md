@@ -49,6 +49,16 @@ Weniger geht natürlich auch: Jede Seite ergibt 9 fertige Karten, du kannst auch
 4. Erst eine Probeseite drucken und nachmessen: Die Linie **„50 mm“** unten rechts muss genau 5 cm lang sein, eine
    Karte genau 88 × 63 mm. Stimmt das, alle Seiten drucken.
 
+Wo die Einstellung steckt (nicht auf jedem System getestet):
+
+- **Windows, Adobe Acrobat Reader:** Datei → Drucken, unter „Seitenanpassung und Optionen“ **„Tatsächliche Größe“**
+  wählen, Ausrichtung **Querformat**.
+- **Windows, PDF im Browser (Edge, Chrome, Firefox):** im Druckdialog bei „Skalierung“ bzw. „Größe“ **100** oder
+  **„Tatsächliche Größe“** einstellen, nicht „An Seite anpassen“ oder „An druckbaren Bereich anpassen“.
+- **Mac, Vorschau:** Ablage → Drucken, „Details einblenden“, **„Skalieren: 100 %“** und Ausrichtung **quer**. Nicht
+  „Größe anpassen: An Seite anpassen“ wählen.
+- **Linux:** Im Druckdialog die Skalierung auf 100 % stellen bzw. „An Seite anpassen“ abwählen.
+
 ![Ein Druckbogen mit 9 Karten und Schnittmarken](docs/bogen.png)
 
 ## 2. Schneiden
@@ -91,24 +101,62 @@ Die 9 leeren Karten sind für eigene Ideen: die Aufgabe in beide Hälften schrei
 
 ## Eigene Karten erzeugen
 
-Die Karten werden aus [karten.txt](karten.txt) erzeugt. Dort steht eine Karte pro Zeile, unter Überschriften wie
-`## Namen`. Texte ändern oder ergänzen und dann neu bauen:
+Zum Ausdrucken brauchst du nur das fertige PDF. Wer Texte ändern oder eigene Karten ergänzen will, baut das PDF
+selbst neu. Die Karten stehen in [karten.txt](karten.txt), eine Karte pro Zeile, unter Überschriften wie `## Namen`.
+
+Gebraucht wird Python 3 mit [ReportLab](https://www.reportlab.com/). Die Schriften [Inter](https://rsms.me/inter/)
+und [Noto Emoji](https://fonts.google.com/noto/specimen/Noto+Emoji) liegen im Ordner `schriften/` bei, du musst
+nichts installieren.
+
+### Linux
+
+```sh
+sudo dnf install python3-reportlab      # Fedora
+sudo apt install python3-reportlab      # Debian, Ubuntu
+python3 karten.py
+```
+
+### Windows (ungetestet)
+
+1. Python von [python.org](https://www.python.org/downloads/) installieren. Im Installer den Haken bei
+   **„Add python.exe to PATH“** setzen. Alternativ in der Eingabeaufforderung: `winget install Python.Python.3.13`
+2. Dieses Repo herunterladen: oben auf der GitHub-Seite **„Code“ → „Download ZIP“** und entpacken.
+3. Im entpackten Ordner mit Rechtsklick **„Im Terminal öffnen“** wählen.
+4. Einmalig ReportLab installieren, dann das PDF bauen:
+
+   ```powershell
+   py -m pip install -r requirements.txt
+   py karten.py
+   ```
+
+### Mac (ungetestet)
+
+1. Python von [python.org](https://www.python.org/downloads/) installieren (oder mit Homebrew: `brew install python`).
+2. Dieses Repo herunterladen: **„Code“ → „Download ZIP“** und entpacken.
+3. Das Programm **Terminal** öffnen, `cd ` eintippen (mit Leerzeichen), den entpackten Ordner ins Fenster ziehen und
+   Enter drücken.
+4. Einmalig eine eigene Python-Umgebung mit ReportLab anlegen, dann das PDF bauen:
+
+   ```sh
+   python3 -m venv .venv
+   .venv/bin/pip install -r requirements.txt
+   .venv/bin/python karten.py
+   ```
+
+   Später reicht `.venv/bin/python karten.py`.
+
+### Optionen und Anpassungen
 
 ```sh
 python3 karten.py              # erzeugt krazy-wordz-erweiterung.pdf
 python3 karten.py --leer 18    # mit 18 statt 9 leeren Karten
 ```
 
-Gebraucht werden Python 3 mit [ReportLab](https://www.reportlab.com/) und die Schriften
-[Inter](https://rsms.me/inter/) und [Noto Emoji](https://fonts.google.com/noto/specimen/Noto+Emoji). Unter Fedora:
+Unter Windows heißt der Befehl `py` statt `python3`, auf dem Mac `.venv/bin/python`.
 
-```sh
-sudo dnf install python3-reportlab rsms-inter-fonts google-noto-emoji-fonts
-```
-
-Auf anderen Systemen die Pfade zu den Schriften oben in `karten.py` (`SCHRIFTEN`) anpassen. Eine neue Kategorie
-bekommt ihre Farbe und ihr Symbol in `karten.py` unter `KATEGORIEN`, ohne Eintrag gibt es eine Ersatzfarbe.
-Die Bilder in `docs/` erzeugt `beispielbilder.py` aus dem PDF.
+Eine neue Kategorie bekommt ihre Farbe und ihr Symbol in `karten.py` unter `KATEGORIEN`, ohne Eintrag gibt es eine
+Ersatzfarbe. Die Bilder in `docs/` erzeugt `beispielbilder.py` aus dem PDF (braucht zusätzlich Pillow und `pdftoppm`
+aus Poppler).
 
 Ideen für neue Karten sind willkommen, gern als Issue oder Pull Request.
 
@@ -117,6 +165,7 @@ Ideen für neue Karten sind willkommen, gern als Issue oder Pull Request.
 - Kartentexte, PDF und Bilder: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de),
   also frei zum Ausdrucken, Weitergeben und Verändern, aber nicht zum Verkaufen.
 - Programmcode (`karten.py`, `beispielbilder.py`): MIT, siehe [LICENSE](LICENSE).
+- Schriften in `schriften/`: SIL Open Font License 1.1, siehe die Lizenzdateien dort.
 
 Krazy Wordz ist eine Marke der Ravensburger Verlag GmbH, Pokémon eine Marke von Nintendo, Creatures und GAME FREAK.
 Dieses Projekt steht mit keinem dieser Unternehmen in Verbindung. Die Rückseite in der Abbildung ist ein Platzhalter.
