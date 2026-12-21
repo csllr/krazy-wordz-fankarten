@@ -114,7 +114,7 @@ d.text((spalten[2], H - 75), "Hülle 66 × 92 mm, Öffnung oben. Auf dem Tisch l
 bild.convert("RGB").save(DOCS / "aufbau.png", optimize=True)
 
 # ---- Tisch: sechs Karten quer nebeneinander, wie im Spiel
-nummern = [7, 22, 51, 64, 100, 147]
+nummern = [7, 22, 38, 64, 77, 146]
 kb, kh = 88 * 7, 63 * 7
 B2, H2 = 60 + 3 * (kb + 40) + 20, 60 + 2 * (kh + 40) + 20
 tisch = Image.new("RGBA", (B2, H2), (38, 30, 28, 255))
