@@ -7,7 +7,7 @@ pro A4-Seite, mit Schnittmarken und Farben je Kategorie.
 Als Beispiel ist ein komplettes Set mit **180 neuen Aufgaben** dabei, geeignet ab etwa 12 Jahren. Du kannst es direkt
 [als PDF ausdrucken](krazy-wordz-erweiterung.pdf), ohne etwas zu installieren, oder es umschreiben und ergänzen.
 
-![Sechs Karten aus dem Beispielset, so wie sie im Spiel in der Tischmitte liegen](docs/tisch.png)
+![Sechs Karten aus dem Beispielset, so wie sie im Spiel in der Tischmitte liegen](docs/beispielkarten.png)
 
 > Inoffizielles Fanprojekt, nicht von Ravensburger. Du brauchst das Originalspiel (Buchstaben, Tableaus,
 > Tippkarten). Die Texte sind neu geschrieben, es sind keine Originalkarten enthalten.

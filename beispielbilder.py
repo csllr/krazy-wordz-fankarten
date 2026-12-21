@@ -126,7 +126,7 @@ for i, nr in enumerate(nummern):
     rand = Image.new("RGBA", (kb, kh), (0, 0, 0, 0))
     ImageDraw.Draw(rand).rounded_rectangle((0, 0, kb - 1, kh - 1), 8, fill=(225, 235, 245, 40), outline=(170, 180, 195, 255), width=3)
     tisch.alpha_composite(rand, (x, y))
-tisch.convert("RGB").save(DOCS / "tisch.png", optimize=True)
+tisch.convert("RGB").save(DOCS / "beispielkarten.png", optimize=True)
 
 # ---- Einzelkarte
 karte(51).convert("RGB").save(DOCS / "karte.png", optimize=True)
