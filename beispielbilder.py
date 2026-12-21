@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Beispielbilder für die README aus dem fertigen PDF erzeugen.
 
-Aufruf:  python3 beispielbilder.py krazy-wordz-erweiterung.pdf <tempordner> docs
+Aufruf:  python3 beispielbilder.py krazy-wordz-fankarten.pdf <tempordner> docs
 Braucht pdftoppm (poppler-utils) und Pillow.
 """
 import subprocess, sys

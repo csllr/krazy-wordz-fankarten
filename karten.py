@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Druckbogen (A4 quer, 3x3) mit Aufgabenkarten für die Krazy-Wordz-Erweiterung.
+"""Druckbogen (A4 quer, 3x3) mit Aufgabenkarten für Krazy Wordz (inoffizielles Fanprojekt).
 
 Querformat 88 x 63 mm (Pokémon-Karte quer), passt vor eine alte Karte in Hüllen 66 x 92 mm.
 Wie im Original steht die Aufgabe zweimal auf der Karte, die untere Hälfte auf dem Kopf,
@@ -209,7 +209,7 @@ def fusszeile(c, seite, seiten, seite_b):
     c.setFont("Klein", 7)
     c.setFillColor(HexColor("#777777"))
     y = 4.5 * mm
-    c.drawString(15 * mm, y, f"Krazy Wordz · Erweiterung · Seite {seite}/{seiten} · "
+    c.drawString(15 * mm, y, f"Fankarten für Krazy Wordz (inoffiziell) · Seite {seite}/{seiten} · "
                              "mit 100 % (tatsächliche Größe) drucken")
     # Kontrollmaß 50 mm
     x1, x2 = seite_b - 15 * mm - 50 * mm, seite_b - 15 * mm
@@ -224,7 +224,7 @@ def fusszeile(c, seite, seiten, seite_b):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("karten", nargs="?", default=HIER / "karten.txt")
-    ap.add_argument("ausgabe", nargs="?", default=HIER / "krazy-wordz-erweiterung.pdf")
+    ap.add_argument("ausgabe", nargs="?", default=HIER / "krazy-wordz-fankarten.pdf")
     ap.add_argument("--leer", type=int, default=9, help="Anzahl Leerkarten am Ende (Standard 9)")
     args = ap.parse_args()
 
@@ -239,7 +239,7 @@ def main():
     y0 = (seite_h - ZEILEN * KARTE_H) / 2 + 1.5 * mm
 
     c = canvas.Canvas(str(args.ausgabe), pagesize=(seite_b, seite_h))
-    c.setTitle("Krazy Wordz – Erweiterungskarten")
+    c.setTitle("Fankarten für Krazy Wordz (inoffiziell)")
     for s in range(seiten):
         schnittmarken(c, x0, y0)
         for i, (kategorie, text) in enumerate(karten[s * pro_seite:(s + 1) * pro_seite]):

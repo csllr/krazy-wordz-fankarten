@@ -1,11 +1,11 @@
-# Krazy Wordz – Erweiterungs-Set und Kartengenerator für eigene Aufgabenkarten
+# Eigene Aufgabenkarten für Krazy Wordz: Generator und Beispielset (inoffizielles Fanprojekt)
 
 Mit diesem Generator machst du eigene Aufgabenkarten für das Partyspiel **Krazy Wordz** von Ravensburger. Du schreibst
 deine Aufgaben in eine Textdatei, eine pro Zeile, und das Python-Skript baut daraus ein druckfertiges PDF: 9 Karten
 pro A4-Seite, mit Schnittmarken und Farben je Kategorie.
 
 Als Beispiel ist ein komplettes Set mit **180 neuen Aufgaben** dabei, geeignet ab etwa 12 Jahren. Du kannst es direkt
-[als PDF ausdrucken](krazy-wordz-erweiterung.pdf), ohne etwas zu installieren, oder es umschreiben und ergänzen.
+[als PDF ausdrucken](krazy-wordz-fankarten.pdf), ohne etwas zu installieren, oder es umschreiben und ergänzen.
 
 ![Sechs Karten aus dem Beispielset, so wie sie im Spiel in der Tischmitte liegen](docs/beispielkarten.png)
 
@@ -14,7 +14,7 @@ Als Beispiel ist ein komplettes Set mit **180 neuen Aufgaben** dabei, geeignet a
 
 ## Was der Generator macht
 
-- **Karten wie im Original:** Querformat, die Aufgabe steht zweimal darauf, die untere Hälfte auf dem Kopf, damit man
+- **Gleiches Format wie das Original:** Querformat, die Aufgabe steht zweimal darauf, die untere Hälfte auf dem Kopf, damit man
   sie von beiden Seiten des Tischs lesen kann.
 - **Text passt sich an:** Lange Aufgaben werden umbrochen und bei Bedarf kleiner gesetzt.
 - **Kategorien:** Jede hat eine eigene Farbe und ein Symbol, neue kannst du selbst anlegen.
@@ -25,7 +25,7 @@ Als Beispiel ist ein komplettes Set mit **180 neuen Aufgaben** dabei, geeignet a
 
 ## 1. Karten erzeugen
 
-Willst du nur das Beispielset drucken? Dann nimm das [fertige PDF](krazy-wordz-erweiterung.pdf) und mach bei
+Willst du nur das Beispielset drucken? Dann nimm das [fertige PDF](krazy-wordz-fankarten.pdf) und mach bei
 [Schritt 2](#2-drucken) weiter.
 
 ### Aufgaben schreiben
@@ -90,7 +90,7 @@ python3 karten.py
 ### Optionen
 
 ```sh
-python3 karten.py                                    # karten.txt -> krazy-wordz-erweiterung.pdf
+python3 karten.py                                    # karten.txt -> krazy-wordz-fankarten.pdf
 python3 karten.py meine-karten.txt meine-karten.pdf  # eigene Textdatei, eigenes PDF
 python3 karten.py --leer 18                          # 18 statt 9 leere Karten, mit 0 keine
 ```
@@ -108,7 +108,7 @@ Eine neue Kategorie funktioniert sofort und bekommt automatisch eine Ersatzfarbe
 
 ## Das Beispielset
 
-**[krazy-wordz-erweiterung.pdf](krazy-wordz-erweiterung.pdf)** (21 Seiten) enthält 180 Aufgaben in 10 Kategorien und
+**[krazy-wordz-fankarten.pdf](krazy-wordz-fankarten.pdf)** (21 Seiten) enthält 180 Aufgaben in 10 Kategorien und
 9 leere Karten. Es ist sofort spielbar und zeigt, was für Aufgaben gut funktionieren:
 
 | Kategorie | Beispiele |
