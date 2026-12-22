@@ -18,7 +18,7 @@ def karte(nr):
     if not png.exists():
         subprocess.run(["pdftoppm", "-r", str(DPI), "-png", "-singlefile", "-f", str(seite), "-l", str(seite),
                         PDF, str(png.with_suffix(""))], check=True)
-    im = Image.open(png)
+    im = Image.open(png).rotate(-90, expand=True)  # Seite ist hochkant, der Bogen darauf gedreht
     x0, ytop = (297 - 264) / 2, 210 - ((210 - 189) / 2 + 1.5) - 189
     sp, ze = idx % 3, idx // 3
     x, y = x0 + sp * 88, ytop + ze * 63

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Druckbogen (A4 quer, 3x3) mit Aufgabenkarten für Krazy Wordz (inoffizielles Fanprojekt).
+"""Druckbogen (3x3 Karten, auf A4 hochkant um 90° gedreht) mit Aufgabenkarten für Krazy Wordz (inoffiziell).
 
 Querformat 88 x 63 mm (Pokémon-Karte quer), passt vor eine alte Karte in Hüllen 66 x 92 mm.
 Wie im Original steht die Aufgabe zweimal auf der Karte, die untere Hälfte auf dem Kopf,
@@ -9,6 +9,7 @@ Aufruf:  python3 karten.py [karten.txt] [ausgabe.pdf] [--leer N]
 import argparse
 from pathlib import Path
 
+from reportlab import rl_config
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.units import mm
@@ -238,9 +239,17 @@ def main():
     x0 = (seite_b - SPALTEN * KARTE_B) / 2
     y0 = (seite_h - ZEILEN * KARTE_H) / 2 + 1.5 * mm
 
-    c = canvas.Canvas(str(args.ausgabe), pagesize=(seite_b, seite_h))
+    # Nur FlateDecode, kein ASCII85 davor: Der CUPS-Filter pdftopdf (libcupsfilters 2.x) kann
+    # verkettete Filter nicht lesen und druckt sonst leere Seiten.
+    rl_config.useA85 = 0
+    # Die Seite ist A4 hochkant, der Druckbogen darauf um 90° gedreht. So passt sie ohne
+    # Einstellung im Druckdialog aufs Papier; ein Querformat-PDF wird je nach Programm und
+    # Treiber doppelt gedreht und abgeschnitten.
+    c = canvas.Canvas(str(args.ausgabe), pagesize=A4)
     c.setTitle("Fankarten für Krazy Wordz (inoffiziell)")
     for s in range(seiten):
+        c.translate(A4[0], 0)
+        c.rotate(90)
         schnittmarken(c, x0, y0)
         for i, (kategorie, text) in enumerate(karten[s * pro_seite:(s + 1) * pro_seite]):
             spalte, zeile = i % SPALTEN, i // SPALTEN

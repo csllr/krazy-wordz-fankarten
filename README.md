@@ -139,21 +139,26 @@ auch nur einen Teil der Seiten drucken.
 
 ## 2. Drucken
 
-1. PDF öffnen und **Querformat** einstellen.
+Die Seiten im PDF sind A4 hochkant, der Druckbogen liegt darauf gedreht. Am Bildschirm steht er deshalb auf der
+Seite, aufs Papier passt er ohne Drehen.
+
+1. Ausrichtung **Hochformat** lassen bzw. **nicht auf Querformat** stellen, sonst wird der Bogen gedreht und
+   abgeschnitten.
 2. Größe **100 %** bzw. **„Tatsächliche Größe“** wählen, **nicht** „An Seite anpassen“.
 3. Nur **einseitig** drucken.
-4. Erst eine Probeseite drucken und nachmessen: Die Linie **„50 mm“** unten rechts muss genau 5 cm lang sein, eine
-   Karte genau 88 × 63 mm. Stimmt das, alle Seiten drucken.
+4. Erst eine Probeseite drucken und nachmessen: Die Linie **„50 mm“** am Rand muss genau 5 cm lang sein, eine Karte
+   genau 88 × 63 mm. Stimmt das, alle Seiten drucken.
 
 Wo die Einstellung steckt (nicht auf jedem System getestet):
 
 - **Windows, Adobe Acrobat Reader:** Datei → Drucken, unter „Seitenanpassung und Optionen“ **„Tatsächliche Größe“**
-  wählen, Ausrichtung **Querformat**.
+  wählen, Ausrichtung **Hochformat** oder **automatisch**.
 - **Windows, PDF im Browser (Edge, Chrome, Firefox):** im Druckdialog bei „Skalierung“ bzw. „Größe“ **100** oder
   **„Tatsächliche Größe“** einstellen, nicht „An Seite anpassen“ oder „An druckbaren Bereich anpassen“.
-- **Mac, Vorschau:** Ablage → Drucken, „Details einblenden“, **„Skalieren: 100 %“** und Ausrichtung **quer**. Nicht
+- **Mac, Vorschau:** Ablage → Drucken, „Details einblenden“, **„Skalieren: 100 %“** und Ausrichtung **hoch**. Nicht
   „Größe anpassen: An Seite anpassen“ wählen.
-- **Linux:** Im Druckdialog die Skalierung auf 100 % stellen bzw. „An Seite anpassen“ abwählen.
+- **Linux, Dokumentenbetrachter (Papers, Evince):** im Reiter „Seitenbehandlung“ **Seitenskalierung „Kein“**,
+  Ausrichtung unter „Seite einrichten“ auf **Hochformat** lassen.
 
 ![Ein Druckbogen mit 9 Karten und Schnittmarken](docs/bogen.png)
 
